@@ -23,7 +23,7 @@ export default function Home() {
             <a href="#venues" className="text-gray-600 hover:text-orange-500 transition-colors">Espacios</a>
             <a href="#lofts" className="text-gray-600 hover:text-orange-500 transition-colors">Lofts</a>
             <a href="#profitability" className="text-gray-600 hover:text-orange-500 transition-colors">Rentabilidad</a>
-            <a href="#contact" className="text-gray-600 hover:text-orange-500 transition-colors">Contacto</a>
+            <a href="/dashboard" className="bg-orange-500 text-white px-4 py-2 rounded-lg hover:bg-orange-600 transition-colors">Dashboard</a>
           </nav>
 
           {/* Mobile Menu Button */}
@@ -52,8 +52,8 @@ export default function Home() {
                  onClick={() => setMobileMenuOpen(false)}>Lofts</a>
               <a href="#profitability" className="block py-2 text-gray-600 hover:text-orange-500 transition-colors"
                  onClick={() => setMobileMenuOpen(false)}>Rentabilidad</a>
-              <a href="#contact" className="block py-2 text-gray-600 hover:text-orange-500 transition-colors"
-                 onClick={() => setMobileMenuOpen(false)}>Contacto</a>
+              <a href="/dashboard" className="block py-2 bg-orange-500 text-white px-4 rounded-lg hover:bg-orange-600 transition-colors"
+                 onClick={() => setMobileMenuOpen(false)}>Dashboard</a>
             </nav>
           </div>
         )}
@@ -110,24 +110,13 @@ export default function Home() {
 
           {/* CTA Button */}
           <div className="space-y-4">
-            <button className="group relative inline-flex items-center justify-center px-12 py-4 text-lg font-medium tracking-wide text-white transition-all duration-300 transform hover:scale-105">
+            <a href="/dashboard" className="group relative inline-flex items-center justify-center px-12 py-4 text-lg font-medium tracking-wide text-white transition-all duration-300 transform hover:scale-105">
               <div className="absolute inset-0 bg-gradient-to-r from-orange-500 to-amber-500 rounded-full shadow-lg group-hover:shadow-orange-500/25 group-hover:shadow-2xl transition-shadow duration-300"></div>
               <div className="absolute inset-0 bg-gradient-to-r from-orange-600 to-amber-600 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-              <span className="relative">Descubre Aima</span>
-            </button>
-
-            <p className="text-sm text-gray-400 font-light">
-              Tu oportunidad de inversión en el Caribe
-            </p>
+              <span className="relative">Dashboard</span>
+            </a>
           </div>
 
-          {/* Scroll Indicator */}
-          <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2">
-            <div className="flex flex-col items-center space-y-2 animate-bounce">
-              <span className="text-xs text-gray-400 font-light tracking-widest">SCROLL</span>
-              <div className="w-px h-8 bg-gradient-to-b from-orange-400 to-transparent"></div>
-            </div>
-          </div>
         </div>
       </section>
 
